@@ -47,6 +47,10 @@ Toggle {
 	padding: 0;
 }
 
+.unity-base-text-field__input--placeholder {
+	-unity-font-style: italic;
+}
+
 .overlayBackground {
 	background-color: rgba(0, 0, 0, 0.78);
 	width: 100%;
